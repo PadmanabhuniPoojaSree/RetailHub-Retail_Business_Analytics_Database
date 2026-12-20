@@ -125,16 +125,27 @@ A collection of **48 SQL queries** was developed to answer business questions ac
 The queries apply SQL joins, aggregations, subqueries, Common Table Expressions (CTEs), recursive CTEs, window functions, and date-based calculations.
 
 ### Sample Outputs
+
 **Query C – Store-wise sales performance**
+
 ![Sample query output 1](Images/Sample_Output_1.png)
+
 **Query S – Overall payment position distribution**
+
 ![Sample query output 2](Images/Sample_Output_2.png)
+
 **Query AD - Inventory status distribution**
+
 ![Sample query output 3](Images/Sample_Output_3.png)
+
 **Query AL - Month-over-month sales growth**
+
 ![Sample query output 4](Images/Sample_Output_4.png)
+
 **Query AP. Store-wise sales after approved refunds**
+
 ![Sample query output 5](Images/Sample_Output_5.png)
+
 
 ## Key Business Findings
 
